@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NovaEnglishClub Speaking Practice</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div>
+        <p class="brand">NovaEnglishClub</p>
+        <h1>Speaking Practice</h1>
+      </div>
+      <p class="top-note">Real-life English for UK daily life</p>
+    </header>
+
+    <main class="layout">
+      <aside class="lesson-panel" aria-label="Lesson list">
+        <div class="panel-head">
+          <h2>Lessons</h2>
+          <span id="lesson-count"></span>
+        </div>
+        <div id="lesson-list" class="lesson-list"></div>
+      </aside>
+
+      <section class="content-panel" aria-live="polite">
+        <div id="lesson-content"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
